@@ -1,0 +1,19 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+
+# Runtime data
+DataBasePM25.sqlite
+*.sqlite
+*.sqlite3
+old_md5.txt
+
+# Environment files
+.env
+.env.*
+
+# OS files
+.DS_Store
